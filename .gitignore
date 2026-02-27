@@ -1,0 +1,23 @@
+# 🐶🐱 Cat vs Dogs Image Classification
+
+This project performs image classification to distinguish between cats and dogs using Machine Learning / Deep Learning techniques.
+
+## 📌 Project Features
+- Image preprocessing
+- Model training
+- Model evaluation
+- Prediction on new images
+
+## 🛠 Technologies Used
+- Python
+- TensorFlow / Keras
+- NumPy
+- OpenCV
+- Matplotlib
+
+## 📂 Dataset
+Dataset contains training and testing images of cats and dogs.
+
+---
+
+Made as part of Machine Learning practice.
